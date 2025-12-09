@@ -1,0 +1,62 @@
+/* Labels */
+.heading-label {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 5px;
+  margin-right: 6px;
+  border-radius: 4px;
+  color: white;
+}
+
+h1 .heading-label { background: #d32f2f; }
+h2 .heading-label { background: #1976d2; }
+h3 .heading-label { background: #388e3c; }
+
+h1 { outline: 2px dashed #d32f2f; }
+h2 { outline: 2px dashed #1976d2; }
+h3 { outline: 2px dashed #388e3c; }
+
+/* Floating panel */
+#heading-panel {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 260px;
+  max-height: 400px;
+  overflow-y: auto;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  z-index: 99999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#heading-panel h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#heading-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#heading-panel li {
+  padding: 4px 6px;
+  margin: 2px 0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#heading-panel li:hover {
+  background: #f0f0f0;
+}
+
+#heading-panel li.h1 { font-weight: bold; color: #d32f2f; }
+#heading-panel li.h2 { padding-left: 12px; color: #1976d2; }
+#heading-panel li.h3 { padding-left: 24px; color: #388e3c; }
